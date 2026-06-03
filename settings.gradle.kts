@@ -20,4 +20,8 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "practice"
-include(":main")
+include(
+    ":main",
+    ":domain",
+    ":auth",
+    ":calculations")
